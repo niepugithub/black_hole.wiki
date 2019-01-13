@@ -1,0 +1,4 @@
+master分支合并所有分支的提交；
+一个独立的项目一个分支，这样方便查阅，也便于减少仓库的数据。
+
+feature/demo分支是基于springboot+mybatis+thymeleaf完成的一个具有分页功能的crud案例。其中用到了mybatis的逆向工程。完成这个案例过程中遇到的问题以及解决办法，都记录在readme文件中
