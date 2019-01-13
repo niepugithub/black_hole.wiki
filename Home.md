@@ -1,4 +1,6 @@
 master分支合并所有分支的提交；
 一个独立的项目一个分支，这样方便查阅，也便于减少仓库的数据。
 
+blank分支是一个空分支，方便创建新项目时候，再建新分支，在新的空分支上提交代码。blank分支就包含.gitignore和readme文件
+
 feature/demo分支是基于springboot+mybatis+thymeleaf完成的一个具有分页功能的crud案例。其中用到了mybatis的逆向工程。完成这个案例过程中遇到的问题以及解决办法，都记录在readme文件中
