@@ -6,4 +6,4 @@ blank分支是一个空分支，方便创建新项目时候，再建新分支，
 feature/demo分支是基于springboot+mybatis+thymeleaf完成的一个具有分页功能的crud案例。其中用到了mybatis的逆向工程。完成这个案例过程中遇到的问题以及解决办法，都记录在readme文件中
 
 
-blank-springboot-demo也是一个空的项目，不过也不全是空的，有个crud但是没有页面的小demo案例
+blank-springboot-demo也是一个空的项目，不过也不全是空的，有个crud但是没有页面的小user-crud-demo案例
